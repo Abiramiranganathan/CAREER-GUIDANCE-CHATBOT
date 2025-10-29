@@ -17,7 +17,7 @@ def load_data():
     coursera_df = pd.read_csv('cleaned_coursera_dataset.csv', encoding='utf-8-sig', index_col=False)
     
     # Remove duplicates based on Title, Skills, and course_url
-    coursera_df = coursera_df.drop_duplicates(subset=['Title', 'Skills', 'course_url'], keep='first')
+    coursera_df = coursera_df.drop_duplicates(subset=['Title', 'Ratings', 'course_url'], keep='first')
     
     career_skills_df = pd.read_csv('cleaned_combined_dataset.csv', encoding='utf-8-sig', index_col=False)
     career_skills_df.columns = career_skills_df.columns.str.strip()  # Strip any hidden whitespace in headers
