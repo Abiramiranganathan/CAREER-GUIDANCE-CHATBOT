@@ -346,3 +346,4 @@ st.sidebar.markdown("- Select careers by number.")
 st.sidebar.markdown("- Choose missing skills by number.")
 st.sidebar.markdown("- Use 'next', 'another', 'back', 'update skills' as needed.")
 st.sidebar.markdown("- 'exit' or 'quit' will reset the session—type skills to continue!")
+
